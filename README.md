@@ -1,6 +1,6 @@
 # Java Programming Practice
 
-A collection of Java programs covering core Java, object-oriented programming, collections, and generics.
+A collection of Java practice programs covering core Java, object-oriented programming, collections, generics, lambda expressions, functional interfaces, and Stream API.
 
 ## Repository Structure
 
@@ -26,12 +26,28 @@ JAVA-PROGRAMS/
 │       ├── LinkedList1.java
 │       ├── Linked_hash_map.java
 │       └── TreeListss.java
-└── 04-Generics/
-    └── LinkedLists/
-        ├── GenericClassForTwovariables.java
-        ├── GenericClassforArrays.java
-        ├── GenericUsingInterface.java
-        └── Genericss12.java
+├── 04-Generics/
+│   └── LinkedLists/
+│       ├── GenericClassForTwovariables.java
+│       ├── GenericClassforArrays.java
+│       ├── GenericUsingInterface.java
+│       └── Genericss12.java
+└── 05-Lambda_Expressions/
+    ├── AddLambdaDemo.java
+    ├── AdvancePredicate.java
+    ├── ConsumerFunctionalInterface.java
+    ├── FunctionalInterfacess.java
+    ├── FunctionalInterfacs.java
+    ├── FunctionClass.java
+    ├── FunctionsInFunctionalInterface.java
+    ├── LambdaExpWithoutCurlyBraces.java
+    ├── MessageLambdaDemo.java
+    ├── PredicateUsage.java
+    ├── RandomClass.java
+    ├── StreamApis.java
+    ├── StreamApisCollectors.java
+    ├── StudentPassOrFail.java
+    └── Threads.java
 ```
 
 ## Topics Covered
@@ -40,6 +56,10 @@ JAVA-PROGRAMS/
 - Object-oriented programming: abstraction, interfaces, and runtime polymorphism
 - Collections: ArrayList, HashSet, Map, LinkedList, LinkedHashMap, and TreeSet
 - Generics: generic classes, methods, arrays, and interfaces
+- Lambda expressions and functional interfaces
+- Predicate, Consumer, and Function usage
+- Stream API and collectors
+- Basic thread-related practice
 
 ## Notes
 
