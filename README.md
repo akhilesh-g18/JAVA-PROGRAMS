@@ -1,6 +1,6 @@
 # Java Programming Practice
 
-A collection of Java practice programs covering core Java, object-oriented programming, collections, generics, lambda expressions, functional interfaces, and Stream API.
+A collection of Java practice programs covering core Java, object-oriented programming, collections, generics, lambda expressions, functional interfaces, Stream API, and multithreading.
 
 ## Repository Structure
 
@@ -32,34 +32,44 @@ JAVA-PROGRAMS/
 │       ├── GenericClassforArrays.java
 │       ├── GenericUsingInterface.java
 │       └── Genericss12.java
-└── 05-Lambda_Expressions/
-    ├── AddLambdaDemo.java
-    ├── AdvancePredicate.java
-    ├── ConsumerFunctionalInterface.java
-    ├── FunctionalInterfacess.java
-    ├── FunctionalInterfacs.java
-    ├── FunctionClass.java
-    ├── FunctionsInFunctionalInterface.java
-    ├── LambdaExpWithoutCurlyBraces.java
-    ├── MessageLambdaDemo.java
-    ├── PredicateUsage.java
-    ├── RandomClass.java
-    ├── StreamApis.java
-    ├── StreamApisCollectors.java
-    ├── StudentPassOrFail.java
-    └── Threads.java
+├── 05-Lambda_Expressions/
+│   ├── AddLambdaDemo.java
+│   ├── AdvancePredicate.java
+│   ├── ConsumerFunctionalInterface.java
+│   ├── FunctionalInterfacess.java
+│   ├── FunctionalInterfacs.java
+│   ├── FunctionClass.java
+│   ├── FunctionsInFunctionalInterface.java
+│   ├── LambdaExpWithoutCurlyBraces.java
+│   ├── MessageLambdaDemo.java
+│   ├── PredicateUsage.java
+│   ├── RandomClass.java
+│   ├── StreamApis.java
+│   ├── StreamApisCollectors.java
+│   ├── StudentPassOrFail.java
+│   └── Threads.java
+└── 06-Stream_API/
+    ├── ConsumerFuntionalInterface.java
+    ├── DistinctElmentss.java
+    ├── EvenNummbersUsingStream.java
+    ├── FunctionalOperators.java
+    ├── MapMethods.java
+    ├── MinAndMax.java
+    ├── SortingUsingStreamApi.java
+    ├── StreamGenerate.java
+    └── StreamIterate.java
 ```
 
 ## Topics Covered
 
-- Core Java basics and methods
-- Object-oriented programming: abstraction, interfaces, and runtime polymorphism
-- Collections: ArrayList, HashSet, Map, LinkedList, LinkedHashMap, and TreeSet
-- Generics: generic classes, methods, arrays, and interfaces
-- Lambda expressions and functional interfaces
-- Predicate, Consumer, and Function usage
-- Stream API and collectors
-- Basic thread-related practice
+- **Core Java:** Basics, methods, and simple programs
+- **Object-Oriented Programming:** Abstraction, interfaces, and runtime polymorphism
+- **Collections Framework:** ArrayList, HashSet, Map, LinkedList, LinkedHashSet, LinkedHashMap, and TreeSet
+- **Generics:** Generic classes, arrays, and interfaces
+- **Lambda Expressions:** Lambda syntax and functional interfaces
+- **Functional Interfaces:** Predicate, Consumer, and Function
+- **Stream API:** Filtering, mapping, sorting, distinct elements, minimum and maximum values, generating and iterating streams, and terminal operations
+- **Multithreading:** Basic thread-related practice
 
 ## Notes
 
