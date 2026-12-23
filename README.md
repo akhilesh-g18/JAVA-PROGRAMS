@@ -1,6 +1,6 @@
 # Java Programming Practice
 
-A collection of Java practice programs covering core Java, object-oriented programming, collections, generics, lambda expressions, functional interfaces, Stream API, and multithreading.
+A collection of Java practice programs covering core Java, object-oriented programming, collections, generics, lambda expressions, functional interfaces, Stream API, multithreading, and exception handling.
 
 ## Repository Structure
 
@@ -48,16 +48,28 @@ JAVA-PROGRAMS/
 │   ├── StreamApisCollectors.java
 │   ├── StudentPassOrFail.java
 │   └── Threads.java
-└── 06-Stream_API/
-    ├── ConsumerFuntionalInterface.java
-    ├── DistinctElmentss.java
-    ├── EvenNummbersUsingStream.java
-    ├── FunctionalOperators.java
-    ├── MapMethods.java
-    ├── MinAndMax.java
-    ├── SortingUsingStreamApi.java
-    ├── StreamGenerate.java
-    └── StreamIterate.java
+├── 06-Stream_API/
+│   ├── ConsumerFuntionalInterface.java
+│   ├── DistinctElmentss.java
+│   ├── EvenNummbersUsingStream.java
+│   ├── FunctionalOperators.java
+│   ├── MapMethods.java
+│   ├── MinAndMax.java
+│   ├── SortingUsingStreamApi.java
+│   ├── StreamGenerate.java
+│   └── StreamIterate.java
+└── Exceptions/
+    ├── ArthematicException.java
+    ├── CustomExeptionss.java
+    ├── IOExceptionsss.java
+    ├── MultipleCatchBlocks.java
+    ├── NestedTryBlocks.java
+    ├── NullPointerExceptionssss.java
+    ├── NummberFormatExceptionns.java
+    ├── ThrowsKeyword.java
+    ├── UncheckedExceptions.java
+    ├── UncheckedExceptionsRuntimeExceptions.java
+    └── UserDefinedExceptionss.java
 ```
 
 ## Topics Covered
@@ -70,6 +82,7 @@ JAVA-PROGRAMS/
 - **Functional Interfaces:** Predicate, Consumer, and Function
 - **Stream API:** Filtering, mapping, sorting, distinct elements, minimum and maximum values, generating and iterating streams, and terminal operations
 - **Multithreading:** Basic thread-related practice
+- **Exception Handling:** Arithmetic, I/O, null pointer, number format, custom and user-defined exceptions, multiple and nested try-catch blocks, and the `throw` and `throws` keywords
 
 ## Notes
 
