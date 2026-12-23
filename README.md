@@ -58,7 +58,7 @@ JAVA-PROGRAMS/
 │   ├── SortingUsingStreamApi.java
 │   ├── StreamGenerate.java
 │   └── StreamIterate.java
-└── Exceptions/
+└── 07-Exceptions/
     ├── ArthematicException.java
     ├── CustomExeptionss.java
     ├── IOExceptionsss.java
